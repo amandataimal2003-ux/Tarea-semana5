@@ -1,0 +1,13 @@
+En una comunidad ocurre un corte de agua por daño en la tubería, 
+Para organizar la información, la comunidad utiliza un número de
+WhatsApp normal. Si un vecino encuentra un tubo roto o no tiene 
+servicio, envía un reporte con su ubicación. Una API toma ese mensaje
+al instante y lo separa de las conversaciones comunes. 
+Sin intervención humana, la API envía la alerta de urgencia 
+directamente al comité de acueducto. También coloca un marcador
+automático en un mapa digital para ubicar el daño. Esto permite
+gestionar las fallas fácilmente sin tener que leer cientos de
+chats desordenados. Si se debe cortar el servicio para reparar,
+la API avisa por mensaje solo a los afectados. Así, la comunidad
+soluciona los problemas de agua de forma rápida, directa y sin
+caos.

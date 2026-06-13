@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba POST</title>
+</head>
+<body>
+
+    <h1>Página web para probar el POST</h1>
+
+    <script> 
+        alert('funciona');
+
+        const payload = {
+            mensaje: 'finalizacion tarea semana5'
+        };
+
+    
+        fetch('https://expert-system-vpvr6vpw64wv2pw5j-3000.app.github.dev/reporte', {
+            method: 'POST', // 👈 El método POST sigue estando aquí adentro legítimamente
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        })
+        .then(respuesta => respuesta.json())
+        .then(datos => {
+            console.log('Éxito:', datos.estado);
+            console.log('Mensaje del servidor:', datos.mensaje);
+        })
+        .catch(error => console.error('error:', error));
+    </script>  
+
+</body>
+</html>

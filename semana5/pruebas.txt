@@ -1,0 +1,3 @@
+En la ruta/ sale Servidor activo
+En la ruta/ sale saludos comunidad 
+En la ruta/ sale saludo a Juan 
